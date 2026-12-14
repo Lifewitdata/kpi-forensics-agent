@@ -1,0 +1,10 @@
+{
+  "cases": 30,
+  "verdict_accuracy": 1.0,
+  "root_cause_accuracy": 1.0,
+  "sql_execution_success": 1.0,
+  "false_alarm_rate": 0.0,
+  "refusal_accuracy": 1.0,
+  "mean_confidence_correct": 0.8823333333333334,
+  "mean_latency_ms": 120.193
+}
